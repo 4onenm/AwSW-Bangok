@@ -287,10 +287,28 @@ def bryce3_afterparty(ml):
         .search_say("There we go.")
     )
 
-    clothes_fix.search_say("Is it okay for you to sleep like this?") \
-        .link_from('bangok_four_bryce3_ok_to_sleep') \
+    ( clothes_fix
+        # Clothes fix first part
+        .search_say("Is it okay for you to sleep like this?")
+        .link_from('bangok_four_bryce3_ok_to_sleep')
+        # Bryce3 somno hook
+        .hook_to(
+            'bangok_four_bryce3_somno_decide',
+            return_link=True,
+            condition=make_dev('(persistent.nsfwtoggle == True) and (bangok_four_bryce3_store.unplayed == False)'),
+        )
+        .search_say("Good night, Bryce.")
+        .link_behind_from('bangok_four_bryce3_somno_end')
+    )
 
-    clothes_fix.hook_to('bangok_four_bryce3_ok_to_sleep', return_link=False, condition=make_dev('(persistent.nsfwtoggle == True) and (bangok_four_bryce3_store.unplayed == False) and (bangok_four_bryce3_store.mc_bottom == True)'))
+    ( clothes_fix
+        # Clothes fix second part
+        .hook_to(
+            'bangok_four_bryce3_ok_to_sleep',
+            return_link=False,
+            condition=make_dev('(persistent.nsfwtoggle == True) and (bangok_four_bryce3_store.unplayed == False) and (bangok_four_bryce3_store.mc_bottom == True)'),
+        )
+    )
 
 def bryce4(ml):
     ( ml.find_label('bryce4skip')
@@ -706,7 +724,7 @@ def load_translations(mod_name):
 @loadable_mod
 class BangOkMod(Mod):
     name = "BangOk"
-    version = "2026-07-11-child_of_ee49bc3"
+    version = "2026-12-22-child_of_9e251e4"
     author = "4onenm"
     nsfw = True
     dependencies = ["MagmaLink", "CRAP", "?Side Images",  "?Scene Select"]
