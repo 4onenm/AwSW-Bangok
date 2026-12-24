@@ -8,8 +8,8 @@ label bangok_four_bryce3_somno_decide:
     Br flirty "Oh? Anything you want to share?"
 
     menu:
-        "If I wake up horny, would you mind helping me relieve that?" if False:
-            jump bangok_four_bryce3_somno_mc_top
+        "If I wake up horny, would you mind helping me relieve that?" if bangok_four_bryce3_store.mc_bottom == False:
+            jump bangok_four_bryce3_somno_mc_awake
 
         "I wouldn't mind waking up getting fucked.":
             $ renpy.pause (0.5)
@@ -27,13 +27,13 @@ label bangok_four_bryce3_somno_decide:
                     jump bangok_four_bryce3_somno_decide_return
                 "I ask you because I don't mind.":
                     pass
-            jump bangok_four_bryce3_somno_mc_bottom_anal
+            jump bangok_four_bryce3_somno_mc_asleep_anal
 
         "Just feeling very comfortable.":
             $ renpy.pause (0.5)
             jump bangok_four_bryce3_somno_decide_return
 
-label bangok_four_bryce3_somno_mc_top:
+label bangok_four_bryce3_somno_mc_awake:
     $ renpy.pause (0.5)
     Br laugh "All that sex, and you're thinking about more already?"
     c "I just wanted to ask now, in case you weren't awake yet."
@@ -53,7 +53,7 @@ label bangok_four_bryce3_somno_mc_top:
     $ renpy.pause (2.5)
     jump todo_out_of_content_bangok_four_bryce3_somno
 
-label bangok_four_bryce3_somno_mc_bottom_anal:
+label bangok_four_bryce3_somno_mc_asleep_anal:
     c "I know you're not going to hurt me on purpose."
     c "Besides, chances are you end up waking me up to a sexy morning before you're even in."
     Br smirk "When you put it that way, you almost make it sound like a challenge."
@@ -81,19 +81,19 @@ label bangok_four_bryce3_somno_mc_bottom_anal:
     m "In one, I found myself lying on the beach again, with a towel under my hips and the smell of alcohol coloring the sand against my face."
     menu:
         "Wake up.":
-            jump bangok_four_bryce3_somno_mc_bottom_anal_early
+            jump bangok_four_bryce3_somno_mc_asleep_anal_early
         "Drift off.":
             $ renpy.pause (0.5)
     m "My dreams took me other places, to gentle rocking motions like boats and trains and cars, before the human world changed."
     m "I felt a pressure, a distant ache in my gut, tugging me toward wakefulness."
     menu:
         "Wake up.":
-            jump bangok_four_bryce3_somno_mc_bottom_anal_mid
+            jump bangok_four_bryce3_somno_mc_asleep_anal_mid
         "Resist.":
             $ renpy.pause (0.5)
-    jump bangok_four_bryce3_somno_mc_bottom_anal_late
+    jump bangok_four_bryce3_somno_mc_asleep_anal_late
 
-label bangok_four_bryce3_somno_mc_bottom_anal_early:
+label bangok_four_bryce3_somno_mc_asleep_anal_early:
     if bangok_four_playerhasdick == True:
         m "The sensation of my towel being adjusted underneath me, rough fabric sliding against my sensitive member, tugged me from my dreams."
     else:
@@ -142,9 +142,9 @@ label bangok_four_bryce3_somno_mc_bottom_anal_early:
         c "Mnnn... Maybe... didn't think it through... this full..."
     else:
         c "Mnnn... I don't mind at all..."
-    jump bangok_four_bryce3_somno_mc_bottom_anal_mid_merge
+    jump bangok_four_bryce3_somno_mc_asleep_anal_mid_merge
 
-label bangok_four_bryce3_somno_mc_bottom_anal_mid:
+label bangok_four_bryce3_somno_mc_asleep_anal_mid:
     # Player wakes up face-down on Bryce's couch, getting anal from Bryce
     m "As I awoke, though, sensations come to me in the wrong order."
     m "My neck was crooked, hard. My cheek was pressed against the couch's fabric."
@@ -171,9 +171,9 @@ label bangok_four_bryce3_somno_mc_bottom_anal_mid:
     Br smirk  "Thought you might enjoy waking up like this."
     Br flirty "Just relax, enjoy the ride."
     c "Mmnn... f-fuck... okay..."
-    jump bangok_four_bryce3_somno_mc_bottom_anal_mid_merge
+    jump bangok_four_bryce3_somno_mc_asleep_anal_mid_merge
 
-label bangok_four_bryce3_somno_mc_bottom_anal_mid_merge:
+label bangok_four_bryce3_somno_mc_asleep_anal_mid_merge:
     m "With a chuckle, Bryce began to thrust faster, his length pushing deeper inside of me with each movement, his hips pressing all the way against my rear."
     if bangok_four_bryce3_store.mavcondomleftin == True and persistent.bangok_inflation == True:
         m "I clearly hadn't thought through getting fucked while still stuffed with Maverick's condom full of cum."
@@ -263,9 +263,9 @@ label bangok_four_bryce3_somno_mc_bottom_anal_mid_merge:
 
     Br pantflirt "Fuck... you took that so well..."
     Br normal "You okay down there?"
-    jump bangok_four_bryce3_somno_mc_bottom_anal_late_merge
+    jump bangok_four_bryce3_somno_mc_asleep_anal_late_merge
 
-label bangok_four_bryce3_somno_mc_bottom_anal_late:
+label bangok_four_bryce3_somno_mc_asleep_anal_late:
     m  "My dreams became more vivid, raising memories of partners I'd had, of hands and hips and soft moans."
     if bangok_four_playerhasdick == True:
         m "I felt the ache in my groin, the heat of arousal, my hardness stiffening to my emotions."
@@ -325,9 +325,9 @@ label bangok_four_bryce3_somno_mc_bottom_anal_late:
         Br flirty "How's that feel now?"
         c "Mnn... b-better. Still... a lot..."
 
-    jump bangok_four_bryce3_somno_mc_bottom_anal_late_merge
+    jump bangok_four_bryce3_somno_mc_asleep_anal_late_merge
 
-label bangok_four_bryce3_somno_mc_bottom_anal_late_merge:
+label bangok_four_bryce3_somno_mc_asleep_anal_late_merge:
     if persistent.bangok_inflation == True:
         m "My very full, very sore gut cramped, and I let out a pained groan."
     else:
@@ -376,10 +376,10 @@ label bangok_four_bryce3_somno_mc_bottom_anal_late_merge:
             jump .pullout
         "Sure." if bangok_four_bryce3_somno_pullout_attempts == 0:
             $ renpy.pause (0.5)
-            jump bangok_four_bryce3_somno_mc_bottom_anal_pullout
+            jump bangok_four_bryce3_somno_mc_asleep_anal_pullout
         "I guess it's been long enough." if bangok_four_bryce3_somno_pullout_attempts > 0:
             $ renpy.pause (0.5)
-            jump bangok_four_bryce3_somno_mc_bottom_anal_pullout
+            jump bangok_four_bryce3_somno_mc_asleep_anal_pullout
         "Leave the condom in?" if bangok_four_bryce3_store.protection == True:
             m "Bryce laughed at my request."
             if bangok_four_bryce3_store.mavcondomleftin == True:
@@ -398,7 +398,7 @@ label bangok_four_bryce3_somno_mc_bottom_anal_late_merge:
             Br normal "There. Enjoy."
     jump todo_out_of_content_bangok_four_bryce3_somno
 
-label bangok_four_bryce3_somno_mc_bottom_anal_pullout:
+label bangok_four_bryce3_somno_mc_asleep_anal_pullout:
     if bangok_four_bryce3_store.protection == True:
         m "Bryce shifted his weight off of me, and I felt the condom's tug as he began to ease himself out of my body."
         if persistent.bangok_inflation == True:
