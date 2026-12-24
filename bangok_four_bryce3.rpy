@@ -915,7 +915,7 @@ label bangok_four_bryce3_mcbottom_mav_bryce_mp_twin_climax:
                         m "Maverick tugged harder, managing to stretch the condom material to the point his head had almost pulled through my folds."
                         play sound "fx/bubbles.ogg"
                         play sound2 "fx/spray.ogg"
-                        $ bangok_four_bryce3_store.mavbroke == True
+                        $ bangok_four_bryce3_store.mavbroke = True
                         m "He pulled out, tearing the condom material and leaving my cunt lips empty and gaped in one pull. I gasped as the barrier's stretching force disappeared, a river of cum leaking from my breached inner gate to spatter over my legs and Bryce's cock and hindquarters."
                         Br laugh "Hey! I didn't think I'd be getting the mess!"
                     "H-How do we get it out?":
@@ -1310,7 +1310,7 @@ label bangok_four_bryce3_mcbottom_mav_bryce_mp_bryce_finishes:
             else:
                 m "He packed my colon white, his warm, viscous load backing up my innards with the wonderful result of our coitus."
         if (bangok_four_bryce3_store.protection == False) or (bangok_four_bryce3_store.mavcondomleftin == True) or (bangok_four_bryce3_store.mavbroke == True):
-            m "Combined with what Maverick had left within me, I looked a few months pregnant, if not more."
+            m "Combined with what Maverick had left within me, I looked more than a few months pregnant, if not beyond."
             if (bangok_four_bryce3_store.protection == False) or (bangok_four_bryce3_store.mavbroke == True):
                 m "Some of Maverick's load flowed out over my leg, trying to make room for what Bryce was putting in."
 
@@ -2907,7 +2907,7 @@ label bangok_four_bryce3_mcbottom_train_mav_turn:
                                 m "Maverick tugged harder, managing to stretch the condom material to the point his head was almost out of my hole."
                                 play sound "fx/bubbles.ogg"
                                 play sound2 "fx/spray.ogg"
-                                $ bangok_four_bryce3_store.mavbroke == True
+                                $ bangok_four_bryce3_store.mavbroke = True
                                 m "He pulled out, tearing the condom material and leaving my asshole gaped in one go. In a moment his cum rushed to equilibrium within me, saturating my intestinal walls and spurting out of my ass and over my legs in a small river."
                             "[[Push.]":
                                 m "I strained, abused muscles fighting against spasms of pain to contract against any part of the balloon snaking through my insides."
@@ -2972,7 +2972,7 @@ label bangok_four_bryce3_mcbottom_train_mav_turn:
                                 m "Maverick tugged harder, managing to stretch the condom material to the point his head had almost pulled through my folds."
                                 play sound "fx/bubbles.ogg"
                                 play sound2 "fx/spray.ogg"
-                                $ bangok_four_bryce3_store.mavbroke == True
+                                $ bangok_four_bryce3_store.mavbroke = True
                                 m "He pulled out, tearing the condom material and leaving my cunt lips empty and gaped in one pull. I gasped as the barrier's stretching force disappeared, a river of cum leaking from my breached inner gate to spatter over my legs and the sand."
                             "H-How do we get it out?":
                                 m "Gently, Maverick curled his tail around, then pressed it against my distended belly."
@@ -2990,7 +2990,7 @@ label bangok_four_bryce3_mcbottom_train_mav_turn:
                                 m "Maverick tugged harder, managing to stretch the condom material to the point his head had almost pulled through my folds."
                                 play sound "fx/bubbles.ogg"
                                 play sound2 "fx/spray.ogg"
-                                $ bangok_four_bryce3_store.mavbroke == True
+                                $ bangok_four_bryce3_store.mavbroke = True
                                 m "He pulled out, tearing the condom material and leaving my cunt lips empty and gaped in one pull. I gasped as the barrier's stretching force disappeared, a river of cum leaking from my breached inner gate to spatter over my legs and the sand."
                             "H-How do we get it out?":
                                 m "Gently, Maverick curled his tail around, then pressed it against my distended belly."
