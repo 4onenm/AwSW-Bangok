@@ -313,7 +313,7 @@ label bangok_four_bryce4_shower_wasted:
             c "Fffh-- Nnnngh-- Bffh--"
             Br stern "Come on, [player_name]. Give--"
             m "Bryce let up and changed angle slightly, then thrust forward again, his tip finding the center of my cervix."
-            if persistent.bangok_watersports == True && bangok_four_bryce4_store.bryce_ws == "vag":
+            if persistent.bangok_watersports == True and bangok_four_bryce4_store.bryce_ws == "vag":
                 m "My resistance broke, my piss-soaked cervix giving way as his tip rammed my urine-filled womb like a fist."
                 m "I slurred out a yell of pain, one that rapidly turned to panting moans as the burning feeling of the piss on the forced intrusion gave way to the drunken pleasure of feeling him stretching my very core."
             else:
@@ -322,7 +322,7 @@ label bangok_four_bryce4_shower_wasted:
             m "Bryce lay down across my back, growling with pleasure himself."
             Br flirty "You're so tight, [player_name]. You're going to love this."
             m "He began to move again, not pulling out past my cervix, but instead letting it pull at his tip with every withdrawl, before flipping it back with his next thrust."
-            if persistent.bangok_watersports == True && bangok_four_bryce4_store.bryce_ws == "vag":
+            if persistent.bangok_watersports == True and bangok_four_bryce4_store.bryce_ws == "vag":
                 m "I can feel my womb stretching as he thrusts, its urine filling having nowhere else to go to get out of the way of his thick length."
                 m "I weakly put a hand on my belly, feeling my skin stretch slightly with each thrust."
                 m "I don't know how I'll take his load, but I'm too far gone to stop him."
@@ -375,7 +375,7 @@ label bangok_four_bryce4_shower_wasted:
             m "I try to sit up, but yelp as I feel something hard and round move in my ass."
             m "Reaching between my legs, I find the wine bottle, neck-first in my sphincter, partially filled with the debauchery leaking from my body."
             if persistent.bangok_inflation == True:
-                if persistent.bangok_watersports == True && bangok_four_bryce4_store.bryce_ws == "ass":
+                if persistent.bangok_watersports == True and bangok_four_bryce4_store.bryce_ws == "ass":
                     m "Pulling it out releases a rush of still-warm, disgusting cum and urine from my aching sphincter, the watery mass staining my asscheeks as it flowed down toward the tub's drain."
                 else:
                     m "Pulling it out releases a rush of warm, cloying cum from my aching sphincter, the viscous mass pooling around my asscheeks as it seeped out of me."
@@ -383,7 +383,7 @@ label bangok_four_bryce4_shower_wasted:
             m "I try to sit up, but yelp as I feel something hard and round move in my pussy."
             m "Reaching between my legs, I find the wine bottle, neck-first between my nether lips, partially filled with the debauchery leaking from my body."
             if persistent.bangok_inflation == True:
-                if persistent.bangok_watersports == True && bangok_four_bryce4_store.bryce_ws == "vag":
+                if persistent.bangok_watersports == True and bangok_four_bryce4_store.bryce_ws == "vag":
                     m "Though it hadn't been doing terribly much to stop things leaking before, pulling it out releases a fresh rush of still-warm, disgusting cum and urine from my aching lips, the watery mass staining my thighs as it flows down toward the tub's drain."
                 else:
                     m "Though it hadn't been doing terribly much to stop things leaking before, pulling it out releases a fresh rush of warm, cloying cum from my aching lips, the viscous mass pooling around my asscheeks as it seeped out of me."
