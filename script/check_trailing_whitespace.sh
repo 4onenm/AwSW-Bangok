@@ -5,25 +5,27 @@
 # Usage:
 #   check_trailing_whitespace.sh          report violations, exit 1 if any
 #   check_trailing_whitespace.sh --fix    strip trailing whitespace in place
-#
-# Note: trailing spaces inside dialogue strings are technically part of the
-# text; stripping them is almost always desirable, but review the diff once.
 
 cd "$(dirname "$0")/.." || exit 1
+
+# Build the character class with a real tab character
+TAB=$(printf '\t')
+PAT="[ $TAB]+$"
+FIX_PAT="[ $TAB]*$"
 
 GREP_OPTS="-rnE --include=*.rpy --include=*.rpym --include=*.py --exclude-dir=.git --exclude-dir=__pycache__"
 
 if [ "$1" = "--fix" ]; then
-    files=$(grep -rlE '[ \t]+$' $GREP_OPTS .)
+    files=$(grep -rlE "$PAT" $GREP_OPTS . || true)
     if [ -n "$files" ]; then
-        printf '%s\n' "$files" | xargs sed -i 's/[ \t]*$//'
+        printf '%s\n' "$files" | xargs sed -i "s/$FIX_PAT//"
         printf 'Stripped trailing whitespace in:\n%s\n' "$files"
+    else
+        echo "Nothing to fix."
     fi
-    echo "No trailing whitespace remains. All clear!"
-    exit 0
 fi
 
-matches=$(grep -rnE '[ \t]+$' $GREP_OPTS . || true)
+matches=$(grep -rnE "$PAT" $GREP_OPTS . || true)
 
 if [ -n "$matches" ]; then
     printf '%s\n' "$matches"
