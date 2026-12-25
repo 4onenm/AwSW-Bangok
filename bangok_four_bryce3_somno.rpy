@@ -33,26 +33,6 @@ label bangok_four_bryce3_somno_decide:
             $ renpy.pause (0.5)
             jump bangok_four_bryce3_somno_decide_return
 
-label bangok_four_bryce3_somno_mc_awake:
-    $ renpy.pause (0.5)
-    Br laugh "All that sex, and you're thinking about more already?"
-    c "I just wanted to ask now, in case you weren't awake yet."
-    $ renpy.pause (0.5)
-    Br stern "Oh, hang on... If I'm still asleep?"
-    $ renpy.pause (1.0)
-    Br normal "Y'know, keep it to my lower half, I don't think I'd mind."
-    Br laugh "Just don't make a mess on my couch, okay?"
-    Br smirk "And if I wake up horny because of you doing that, you're fine with helping me finish?"
-    c "Deal."
-
-    # Basegame
-    Br "Well, good night, then."
-    c "Good night, Bryce."
-    stop music fadeout 2.0
-    # End basegame
-    $ renpy.pause (2.5)
-    jump todo_out_of_content_bangok_four_bryce3_somno
-
 label bangok_four_bryce3_somno_mc_asleep_anal:
     c "I know you're not going to hurt me on purpose."
     c "Besides, chances are you end up waking me up to a sexy morning before you're even in."
