@@ -1,9 +1,9 @@
 init python in bangok_four_xdamion_store:
     ass_offered = False
-
     position = None
-
     standing_unattempted = True
+
+    equals = False
 
 
 label bangok_four_xdamion_replay_start:
@@ -72,23 +72,48 @@ label bangok_four_xdamion:
                     label bangok_four_xdamion_replay_merge:
                     $ renpy.pause (0.8)
                     Dm normal "Fuck it. Get in here."
+                    jump bangok_four_xdamion_enter_lab
 
-                    scene crapannalab:
-                        zoom 1.2
-                        anchor (0.5, 1.0)
-                        pos (0.5, 1.0)
-                    with wipeleft
-                    play sound ["fx/door/hallwaydoor.ogg", "fx/door/lock.ogg"]
-                    $ renpy.pause(0.5)
+        "I don't suck up, I just get bent over." if persistent.bangok_dev == True:
+            c "The title and fanfare wasn't my choice. Nobody asked me."
+            show damion normal with dissolve
+            c "The only reason I'm here instead of someone else is the PDA I had."
+            c "And with what's been going on, it really feels like life is looking for reasons to screw me."
+            $ renpy.pause (0.5)
+            Dm face "I hate how much I can relate to that."
+            c "So are you going to keep taking it out on me, or..."
+            show damion normal with dissolve
+            menu:
+                c "So are you going to keep taking it out on me, or...{fast}"
+                "Want to blow off some of that frustration with someone on your level?":
+                    show damion face with dissolve
+                    $ renpy.pause (0.5)
+                "May I get through my questions and out of your face?":
+                    $ renpy.pause (0.5)
+                    Dm normal "Whatever."
+                    jump bangok_four_xdamion_canon_whatdidyouwant
 
-                    m "Damion closed and locked the door to the hallway, then backed me against a lab bench, dick already sliding from a slit on his lower body."
+            Dm "Let's not pretend we're on the same level."
+            Dm normal "But I'm fine with leaving that at the door for a bit. Get in here."
+            $ bangok_four_xdamion_store.equals = True
+            jump bangok_four_xdamion_enter_lab
 
-                    if persistent.bangok_watersports == True:
-                        jump bangok_four_xdamion_ws_fuck
-                    else:
-                        jump bangok_four_xdamion_fuck
+label bangok_four_xdamion_enter_lab:
+    scene crapannalab:
+        zoom 1.2
+        anchor (0.5, 1.0)
+        pos (0.5, 1.0)
+    with wipeleft
+    play sound ["fx/door/hallwaydoor.ogg", "fx/door/lock.ogg"]
+    $ renpy.pause(0.5)
 
-label bangok_four_xdamion_fuck:
+    if bangok_four_xdamion_store.equals == True:
+        m "Damion closed and locked the door to the hallway, then turned  back to me, dick already sliding from a slit on his lower body."
+    else:
+        m "Damion closed and locked the door to the hallway, then backed me against a lab bench, dick already sliding from a slit on his lower body."
+        if persistent.bangok_watersports == True:
+            jump bangok_four_xdamion_ws_fuck
+
     show damion normal bangok:
         zoom 1.3
         anchor (0.5,1.0)
@@ -109,6 +134,13 @@ label bangok_four_xdamion_fuck:
     else:
         m "At the sight of his exotic, tapered penis, I felt a welling of heat in my groin, causing a shiver in my love canal."
     $ renpy.pause(0.5)
+
+    if bangok_four_xdamion_store.equals == True:
+        jump bangok_four_xdamion_equals_fuck
+    else:
+        jump bangok_four_xdamion_fuck
+
+label bangok_four_xdamion_fuck:
     Dm arrogant bangok "Well?"
 
     label bangok_four_xdamion_fuck_positionmenu:

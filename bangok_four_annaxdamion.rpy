@@ -304,22 +304,7 @@ label bangok_four_annaxdamion_talk_damion_caught:
                     show damion face with dissolve
                     $ renpy.pause (0.3)
                     Dm face "..."
-                    $ renpy.pause (0.8)
-                    Dm normal "Fuck it. Get in here."
-
-                    scene crapannalab:
-                        zoom 1.2
-                        anchor (0.5, 1.0)
-                        pos (0.5, 1.0)
-                    with wipeleft
-                    play sound ["fx/door/hallwaydoor.ogg", "fx/door/lock.ogg"]
-                    $ renpy.pause(0.5)
-
-                    m "Damion closed and locked the door to the hallway, then backed me against a lab bench, dick already sliding from a slit on his lower body."
-
-                    # NOTE: xdamion ws scenes not to be made accessible from this scene, per anna x damion cg commissioner wishes.
-
-                    jump bangok_four_xdamion_fuck
+                    jump bangok_four_xdamion_replay_merge
 
                 "Reject.":
                     Dm normal "Then don't waste any more of my time. Ask your questions."
