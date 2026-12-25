@@ -11,7 +11,7 @@ label bangok_four_bryce4_bangnokay:
     menu:
         "It didn't mean what you thought it meant.":
             $ renpy.pause (0.5)
-            Br laugh "Whoops. That's my bad, then. Guess you humans don't do things the same way as far as that goes." 
+            Br laugh "Whoops. That's my bad, then. Guess you humans don't do things the same way as far as that goes."
             Br normal "Probably for the best we figured that out, huh?"
             jump b4jump
         "It meant exactly what you thought it meant.":

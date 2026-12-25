@@ -23,7 +23,6 @@ label bangok_four_anna3_intimately_close:
     # Right after:
     #    An "Sure, but then I'd have to ask you if any of those actually got close enough to you."
     #    An "As in... intimately close."
-    # 
     menu:
         "Nope. None. Nobody.":
             if bangok_four_anna2.unplayed == False:

@@ -193,7 +193,7 @@ label bangok_four_adine1:
                     $ renpy.pause (0.5)
                     Ad think b "Interesting."
                     $ bangok_four_adine1choice_sexual = False
-                "Your pun. But I probably would make love with someone.": 
+                "Your pun. But I probably would make love with someone.":
                     $ renpy.pause (0.5)
                     Ad normal b "That was what I'd originally thought."
                     $ bangok_four_adine1choice_sexual = True
@@ -748,7 +748,7 @@ label bangok_four_adine1:
         show bangok_kept_adine1_above:
             zoom 1.0 align (0.5, 0.4) rotate 180
         with dissolvemed
-        
+
         m "As promised, she offered more than just flashing me her rear. She sat on my chest and looked down into my eyes, her wet slit rubbing against me."
         m "As our gazes met, and a blush covered her face, she spoke in a low, gentle tone."
         Ad think b "So, how good are you with your tongue?"
@@ -778,7 +778,7 @@ label bangok_four_adine1:
                 ease 0.5 pos (0.5, 0.52)
                 ease 0.3 pos (0.5, 0.48)
                 repeat
-        
+
         m "After a few moments passing all too soon, Adine began to buck her hips on impulse, seemingly close to orgasm."
         play sound ["fx/silence.ogg","fx/silence.ogg","fx/silence.ogg","fx/varagrowl.ogg"]
         show bangok_kept_adine1_above aroused squirt blush:
@@ -803,7 +803,7 @@ label bangok_four_adine1:
         show bangok_kept_adine1_above aroused blush:
             ease 2.0 zoom 0.85 pos (0.5, 0.3)
         $ renpy.pause (2.0)
-        
+
         play sound "fx/undress.ogg"
         hide bangok_anon_o_ceiling
         hide bangok_kept_adine1_above aroused blush

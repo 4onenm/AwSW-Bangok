@@ -89,7 +89,7 @@ init:
                 hover "image/ui/close_hover.png"
                 action [Hide("bangok_modsettings"), Show("_ml_mod_settings"), Play("audio", "se/sounds/close.ogg")]
                 style "bangok_four_smallwindowclose"
-            
+
             # Title
             if bangok_four_common.bangnokay.check():
                 textbutton bangok_four_common.bangnokay_quest_text(bangok_four_bangnokay_quest):
@@ -279,7 +279,6 @@ init:
                 None, "cg/bangok/adine1/adine_above_extra_squirt.png",
             ),
         ),
-   
     ])
 
 

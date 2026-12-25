@@ -253,8 +253,6 @@ label bangok_four_bryce4_shower_wasted:
             m "I huff at his teasing, then grunt as he pushes himself even deeper into me, shaft disturbing my defiled passage."
             Br smirk "And you'll probably still smell like my piss for a while."
             return
-            
-            
 
     label .male_player:
         m "His tip smears lube up my ass crack, then applies pressure to my sphincter."

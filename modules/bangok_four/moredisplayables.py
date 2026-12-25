@@ -173,7 +173,7 @@ class PersistentRecolorDisplayable(im.ImageBase):
             col = renpy.easy.color(getattr(renpy.store.persistent, self.persistent, self.default))
         except Exception as e:
             raise Exception("In PersistentRecolorDisplayable %r: %r" % (self.persistent, e))
-        
+
         if self.raw_color == col:
             return False
 
@@ -237,7 +237,7 @@ class PersistentRecolorDisplayable(im.ImageBase):
 
     def predict_one(self):
         return renpy.display.predict.image(self.image)
-    
+
     def predict_files(self):
         return self.image.predict_files()
 
