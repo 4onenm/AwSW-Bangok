@@ -1,13 +1,13 @@
 from pathlib import Path
 import itertools
 
-here = Path(__file__).parent
+here = Path(__file__).parent.parent
 readme = here/"README.md"
 resource = here/'resource'
 assert readme.exists()
 assert resource.exists()
 
-dumbfiles = set('.DS_Store')
+dumbfiles = set(['.DS_Store'])
 
 if __name__ == "__main__":
     with readme.open('r') as f:
