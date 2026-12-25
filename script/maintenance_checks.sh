@@ -2,6 +2,9 @@
 
 cd "$(dirname "$0")/.." || exit 1
 
+# Prevent git output pagination (e.g. git diff calls)
+export GIT_PAGER=cat
+
 failed=0
 ran=0
 
