@@ -1,6 +1,5 @@
 init python in bangok_four_bryce3_store:
     unplayed = True
-    maverick_in = False
     sebastian_in = False
 
     # Train variables
@@ -201,7 +200,6 @@ label bangok_four_bryce3_intro:
 
     Br normal "[player_name] has done their best to fit in and participate tonight. The least you could do is the same."
     $ renpy.pause(0.8)
-    $ bangok_four_bryce3_store.maverick_in = True
     Mv normal "..."
     $ renpy.pause(0.4)
     Mv "Sebastian, where do you sit with this?"
@@ -228,6 +226,7 @@ label bangok_four_bryce3_intro:
     $ bangok_four_bryce3_store.mc_bottom = True # Used temporarily for a conversation option
     $ bangok_four_bryce3_store.top_mav = True
     label bangok_four_bryce3_bottom_choice:
+    $ bangok_four_bryce3_store.unplayed = False
     menu:
         "Wait, bottom all three of you?" if (bangok_four_bryce3_store.mc_bottom == True) and (bangok_four_bryce3_store.sebastian_in == True):
             show sebastian normal flip with dissolve
@@ -1492,7 +1491,6 @@ label bangok_four_bryce3_mcbottom_mav_bryce_mp_bryce_knotted:
 
     $ renpy.pause (1.2)
     $ bangok_four_bryce3_store.knotted = True
-    $ bangok_four_bryce3_store.unplayed = False
     jump bangok_four_bryce3_wannaknowscars
 
 label bangok_four_bryce3_mcbottom_mav_bryce_mp_bryce_knotted_speech_continue:
@@ -2425,6 +2423,7 @@ label bangok_four_bryce3_mcbottom_train:
         "This-- Y-You're too big. I can't...":
             Br stern "Damnit. Maverick--"
             m "Maverick pulled out immediately, stepping away and leaving me to slump onto the ground."
+            $ bangok_four_bryce3_store.mavbackout = True
             scene beachx at Pan ((300, 0), (300, 0), 0.0) with hpunch
             jump bangok_four_bryce3_mcbottom_train_bryce_takeover_mav_turn
         "H-Hah! Oh, this'll be fun.":
@@ -2632,9 +2631,8 @@ label bangok_four_bryce3_mcbottom_train_mav_turn:
             else:
                 m "Then he dragged back, long and slow. His head popping out sent a wave of relaxation through my innards, as my hole spasmed against the cool night air."
 
-            # Using mavbroke to indicate maverick has pissed inside so I don't have to think about yet another variable
-            $ bangok_four_bryce3_store.mavbroke = True
             m "Finally, he lifted his paw from my shoulder blades, releasing me from my service to his cock. I gasped as I slumped to the ground, thanking my lucky stars I'd avoided that internal organ rearrangement."
+            $ bangok_four_bryce3_store.mavbackout = True
             scene beachx at Pan ((300, 0), (300, 0), 0.0) with hpunch
             jump bangok_four_bryce3_mcbottom_train_bryce_takeover_mav_turn
 
@@ -3099,7 +3097,6 @@ label bangok_four_bryce3_mcbottom_train_mav_turn:
     $ renpy.end_replay()
     m "Bryce started to clean up, starting first with our foodscraps. But with the amount of trash left by five people, it was clear it would take a while."
 
-    $ bangok_four_bryce3_store.unplayed = False
     $ bangok_four_bryce3_store.mc_bottom = True
 
     show bryce brow with dissolve
