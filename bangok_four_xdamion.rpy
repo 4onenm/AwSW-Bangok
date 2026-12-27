@@ -185,7 +185,7 @@ label bangok_four_xdamion_fuck:
                     m "I gagged, struggling with blocked airways as he took the pleasure he wanted from my throat."
                     m "I could barely see him throwing his head back in ecstacy, as he pulled my face into his slit."
                     Dm face bangok "Fuuuck, human. It's like you were built to take my cock."
-                    Dm arrogant bangok "Wouldn't it just be perfect if all this hubub, it was dragons who made humans to be their fucktoys? With time travel or some fuckery?"
+                    Dm arrogant bangok "Wouldn't it just be perfect if after all this hubub, it was dragons who made humans to be their fucktoys? With time travel or some fuckery?"
                     Dm "You sure are a prime example."
                     stop soundloop fadeout 0.5
                     m "Finally letting me back off a bit, he waited, almost impatiently, as I caught my breath."
@@ -383,7 +383,7 @@ label bangok_four_xdamion_fuck:
                 m "Sealing his slit against my taut outer lips, he twitched and pulsed, then released jets of seed that packed the end of my canal, layering over my inner walls until no room remained but my womb."
                 m "Then the jets of seed forced themselves deeper, spurting over my innermost walls and seeping through my filled tubes until my sacred temple was thoroughly marked by him."
             elif persistent.bangok_cervpen == True:
-                m "Punching through my inner gate and stretching my outer lips taut, he twitched and pulsed, then released his jets of seed directly into my sacred temple. The cum layered over my innermost walls, marking my innermost walls."
+                m "Punching through my inner gate and stretching my outer lips taut, he twitched and pulsed, then released his jets of seed directly into my sacred temple. The cum layered over my innermost walls, marking my innermost center."
             else:
                 m "Sealing his slit against my taut outer lips, he twitched and pulsed, then released his jets of seed onto my spasming walls."
 
