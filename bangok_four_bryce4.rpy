@@ -248,7 +248,7 @@ label bangok_four_bryce4_intro:
     Br smirk "We could be as messy as we want in your bathtub..."
     m "He tipped the wine bottle toward the basket, glancing over his shoulder toward my bathroom."
     menu:
-        "Wanton debauchery in the shower it is.":
+        "Wanton debauchery in the bathroom it is.":
             $ renpy.pause (0.5)
             jump bangok_four_bryce4_shower_intro
         "Just come back over to the couch.":
